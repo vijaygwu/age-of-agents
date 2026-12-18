@@ -1,6 +1,6 @@
 # Age of Agents Companion Code
 
-Runnable companion material for Book 5, `The Age of AI Agents`.
+Runnable companion material for Book 5 of *The AI Engineer's Library*, `The Age of AI Agents`.
 
 This repository starts with the CI-diagnosis case study used across the book. It is intentionally small: the goal is to show the control boundaries a production agent needs before it earns more autonomy.
 
